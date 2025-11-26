@@ -19,10 +19,7 @@ class ItemImage extends Model
     protected $casts = [
         'is_primary' => 'boolean',
     ];
-
-    /**
-     * Get the item that owns the image.
-     */
+    
     public function item()
     {
         return $this->belongsTo(Item::class);
